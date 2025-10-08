@@ -1,0 +1,26 @@
+<annotation>
+	<folder>Tsa</folder>
+	<filename>Tsa064.jpg</filename>
+	<path>E:\hijaiyah_od\dataset\latih\Tsa064.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>416</width>
+		<height>416</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>Tsa</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>19</xmin>
+			<ymin>140</ymin>
+			<xmax>127</xmax>
+			<ymax>353</ymax>
+		</bndbox>
+	</object>
+</annotation>

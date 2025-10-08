@@ -1,0 +1,26 @@
+<annotation>
+	<folder>Jim</folder>
+	<filename>Jim076.jpg</filename>
+	<path>E:\hijaiyah_od\dataset\latih\Jim076.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>416</width>
+		<height>416</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>Jim</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>96</xmin>
+			<ymin>60</ymin>
+			<xmax>296</xmax>
+			<ymax>174</ymax>
+		</bndbox>
+	</object>
+</annotation>

@@ -1,0 +1,26 @@
+<annotation>
+	<folder>Wawu</folder>
+	<filename>Wawu087.jpg</filename>
+	<path>E:\hijaiyah_od\dataset\latih\Wawu087.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>416</width>
+		<height>416</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>Wawu</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>148</xmin>
+			<ymin>116</ymin>
+			<xmax>317</xmax>
+			<ymax>243</ymax>
+		</bndbox>
+	</object>
+</annotation>

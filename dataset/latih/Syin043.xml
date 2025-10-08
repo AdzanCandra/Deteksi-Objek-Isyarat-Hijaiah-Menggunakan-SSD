@@ -1,0 +1,26 @@
+<annotation>
+	<folder>Syin</folder>
+	<filename>Syin043.jpg</filename>
+	<path>E:\hijaiyah_od\dataset\latih\Syin043.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>416</width>
+		<height>416</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>Syin</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>219</xmin>
+			<ymin>106</ymin>
+			<xmax>400</xmax>
+			<ymax>325</ymax>
+		</bndbox>
+	</object>
+</annotation>

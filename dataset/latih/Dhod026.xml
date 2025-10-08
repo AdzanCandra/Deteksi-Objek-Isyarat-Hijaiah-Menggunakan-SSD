@@ -1,0 +1,26 @@
+<annotation>
+	<folder>Dhod</folder>
+	<filename>Dhod026.jpg</filename>
+	<path>E:\hijaiyah_od\dataset\latih\Dhod026.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>416</width>
+		<height>416</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>Dhod</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>116</xmin>
+			<ymin>56</ymin>
+			<xmax>300</xmax>
+			<ymax>173</ymax>
+		</bndbox>
+	</object>
+</annotation>

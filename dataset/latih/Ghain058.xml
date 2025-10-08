@@ -1,0 +1,26 @@
+<annotation>
+	<folder>Ghain</folder>
+	<filename>Ghain058.jpg</filename>
+	<path>E:\hijaiyah_od\dataset\latih\Ghain058.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>416</width>
+		<height>416</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>Ghain</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>24</xmin>
+			<ymin>132</ymin>
+			<xmax>211</xmax>
+			<ymax>284</ymax>
+		</bndbox>
+	</object>
+</annotation>

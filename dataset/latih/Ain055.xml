@@ -1,0 +1,26 @@
+<annotation>
+	<folder>Ain</folder>
+	<filename>Ain055.jpg</filename>
+	<path>E:\hijaiyah_od\dataset\latih\Ain055.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>416</width>
+		<height>416</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>Ain</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>195</xmin>
+			<ymin>233</ymin>
+			<xmax>383</xmax>
+			<ymax>338</ymax>
+		</bndbox>
+	</object>
+</annotation>

@@ -1,0 +1,26 @@
+<annotation>
+	<folder>Lam</folder>
+	<filename>Lam084.jpg</filename>
+	<path>E:\hijaiyah_od\dataset\latih\Lam084.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>416</width>
+		<height>416</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>Lam</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>240</xmin>
+			<ymin>84</ymin>
+			<xmax>391</xmax>
+			<ymax>279</ymax>
+		</bndbox>
+	</object>
+</annotation>

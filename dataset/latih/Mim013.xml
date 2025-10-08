@@ -1,0 +1,26 @@
+<annotation>
+	<folder>Mim</folder>
+	<filename>Mim013.jpg</filename>
+	<path>E:\hijaiyah_od\dataset\latih\Mim013.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>416</width>
+		<height>416</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>Mim</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>149</xmin>
+			<ymin>134</ymin>
+			<xmax>269</xmax>
+			<ymax>311</ymax>
+		</bndbox>
+	</object>
+</annotation>

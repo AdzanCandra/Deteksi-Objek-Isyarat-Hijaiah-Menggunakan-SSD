@@ -1,0 +1,26 @@
+<annotation>
+	<folder>Kaf</folder>
+	<filename>Kaf018.jpg</filename>
+	<path>E:\hijaiyah_od\dataset\latih\Kaf018.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>416</width>
+		<height>416</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>Kaf</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>236</xmin>
+			<ymin>85</ymin>
+			<xmax>362</xmax>
+			<ymax>330</ymax>
+		</bndbox>
+	</object>
+</annotation>

@@ -1,0 +1,26 @@
+<annotation>
+	<folder>Ya</folder>
+	<filename>Ya020.jpg</filename>
+	<path>E:\hijaiyah_od\dataset\latih\Ya020.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>416</width>
+		<height>416</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>Ya</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>159</xmin>
+			<ymin>66</ymin>
+			<xmax>381</xmax>
+			<ymax>255</ymax>
+		</bndbox>
+	</object>
+</annotation>

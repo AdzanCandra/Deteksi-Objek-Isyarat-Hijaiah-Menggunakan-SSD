@@ -1,0 +1,112 @@
+item {
+	name: "Alif"
+	id: 1
+}
+item {
+	name: "Ba"
+	id: 2
+}
+item {
+	name: "Ta"
+	id: 3
+}
+item {
+	name: "Tsa"
+	id: 4
+}
+item {
+	name: "Jim"
+	id: 5
+}
+item {
+	name: "Ha"
+	id: 6
+}
+item {
+	name: "Kho"
+	id: 7
+}
+item {
+	name: "Dal"
+	id: 8
+}
+item {
+	name: "Dzal"
+	id: 9
+}
+item {
+	name: "Ro"
+	id: 10
+}
+item {
+	name: "Zai"
+	id: 11
+}
+item {
+	name: "Sin"
+	id: 12
+}
+item {
+	name: "Syin"
+	id: 13
+}
+item {
+	name: "Shod"
+	id: 14
+}
+item {
+	name: "Dhod"
+	id: 15
+}
+item {
+	name: "Tho"
+	id: 16
+}
+item {
+	name: "Zho"
+	id: 17
+}
+item {
+	name: "Ain"
+	id: 18
+}
+item {
+	name: "Ghain"
+	id: 19
+}
+item {
+	name: "Fa"
+	id: 20
+}
+item {
+	name: "Qof"
+	id: 21
+}
+item {
+	name: "Kaf"
+	id: 22
+}
+item {
+	name: "Lam"
+	id: 23
+}
+item {
+	name: "Mim"
+	id: 24
+}
+item {
+	name: "Nun"
+	id: 25
+}
+item {
+	name: "Wawu"
+	id: 26
+}
+item {
+	name: "Haa"
+	id: 27
+}
+item {
+	name: "Ya"
+	id: 28
+}

@@ -1,0 +1,26 @@
+<annotation>
+	<folder>Shod</folder>
+	<filename>Shod012.jpg</filename>
+	<path>E:\hijaiyah_od\dataset\latih\Shod012.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>416</width>
+		<height>416</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>Shod</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>226</xmin>
+			<ymin>130</ymin>
+			<xmax>375</xmax>
+			<ymax>265</ymax>
+		</bndbox>
+	</object>
+</annotation>

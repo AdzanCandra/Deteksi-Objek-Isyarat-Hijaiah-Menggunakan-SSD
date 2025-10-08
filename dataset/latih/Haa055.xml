@@ -1,0 +1,26 @@
+<annotation>
+	<folder>Haa</folder>
+	<filename>Haa055.jpg</filename>
+	<path>E:\hijaiyah_od\dataset\latih\Haa055.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>416</width>
+		<height>416</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>Haa</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>185</xmin>
+			<ymin>181</ymin>
+			<xmax>313</xmax>
+			<ymax>345</ymax>
+		</bndbox>
+	</object>
+</annotation>

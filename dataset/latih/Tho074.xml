@@ -1,0 +1,26 @@
+<annotation>
+	<folder>Tho</folder>
+	<filename>Tho074.jpg</filename>
+	<path>E:\hijaiyah_od\dataset\latih\Tho074.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>416</width>
+		<height>416</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>Tho</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>192</xmin>
+			<ymin>101</ymin>
+			<xmax>310</xmax>
+			<ymax>280</ymax>
+		</bndbox>
+	</object>
+</annotation>

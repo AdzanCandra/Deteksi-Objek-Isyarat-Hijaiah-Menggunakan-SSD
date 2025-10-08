@@ -1,0 +1,26 @@
+<annotation>
+	<folder>Nun</folder>
+	<filename>Nun058.jpg</filename>
+	<path>E:\hijaiyah_od\dataset\latih\Nun058.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>416</width>
+		<height>416</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>Nun</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>57</xmin>
+			<ymin>70</ymin>
+			<xmax>193</xmax>
+			<ymax>273</ymax>
+		</bndbox>
+	</object>
+</annotation>

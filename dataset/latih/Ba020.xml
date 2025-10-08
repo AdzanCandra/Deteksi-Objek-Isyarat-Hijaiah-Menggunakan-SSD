@@ -1,0 +1,26 @@
+<annotation>
+	<folder>Ba</folder>
+	<filename>Ba020.jpg</filename>
+	<path>E:\hijaiyah_od\dataset\latih\Ba020.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>416</width>
+		<height>416</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>Ba</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>143</xmin>
+			<ymin>76</ymin>
+			<xmax>257</xmax>
+			<ymax>275</ymax>
+		</bndbox>
+	</object>
+</annotation>

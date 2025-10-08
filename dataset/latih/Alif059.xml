@@ -1,0 +1,26 @@
+<annotation>
+	<folder>Alif</folder>
+	<filename>Alif059.jpg</filename>
+	<path>E:\hijaiyah_od\dataset\latih\Alif059.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>416</width>
+		<height>416</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>Alif</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>23</xmin>
+			<ymin>185</ymin>
+			<xmax>108</xmax>
+			<ymax>340</ymax>
+		</bndbox>
+	</object>
+</annotation>

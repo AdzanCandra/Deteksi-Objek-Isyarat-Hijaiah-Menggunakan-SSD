@@ -1,0 +1,26 @@
+<annotation>
+	<folder>Dzal</folder>
+	<filename>Dzal031.jpg</filename>
+	<path>E:\hijaiyah_od\dataset\latih\Dzal031.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>416</width>
+		<height>416</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>Dzal</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>194</xmin>
+			<ymin>69</ymin>
+			<xmax>326</xmax>
+			<ymax>168</ymax>
+		</bndbox>
+	</object>
+</annotation>

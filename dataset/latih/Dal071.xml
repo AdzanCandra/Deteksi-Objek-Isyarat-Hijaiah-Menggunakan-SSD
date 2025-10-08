@@ -1,0 +1,26 @@
+<annotation>
+	<folder>Dal</folder>
+	<filename>Dal071.jpg</filename>
+	<path>E:\hijaiyah_od\dataset\latih\Dal071.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>416</width>
+		<height>416</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>Dal</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>63</xmin>
+			<ymin>109</ymin>
+			<xmax>372</xmax>
+			<ymax>299</ymax>
+		</bndbox>
+	</object>
+</annotation>

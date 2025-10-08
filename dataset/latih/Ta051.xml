@@ -1,0 +1,26 @@
+<annotation>
+	<folder>Ta</folder>
+	<filename>Ta051.jpg</filename>
+	<path>E:\hijaiyah_od\dataset\latih\Ta051.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>416</width>
+		<height>416</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>Ta</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>79</xmin>
+			<ymin>151</ymin>
+			<xmax>186</xmax>
+			<ymax>343</ymax>
+		</bndbox>
+	</object>
+</annotation>

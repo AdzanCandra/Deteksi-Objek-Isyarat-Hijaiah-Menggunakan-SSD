@@ -1,0 +1,26 @@
+<annotation>
+	<folder>Kho</folder>
+	<filename>Kho096.jpg</filename>
+	<path>E:\hijaiyah_od\dataset\latih\Kho096.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>416</width>
+		<height>416</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>Kho</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>198</xmin>
+			<ymin>91</ymin>
+			<xmax>342</xmax>
+			<ymax>223</ymax>
+		</bndbox>
+	</object>
+</annotation>

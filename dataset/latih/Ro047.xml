@@ -1,0 +1,26 @@
+<annotation>
+	<folder>Ro</folder>
+	<filename>Ro047.jpg</filename>
+	<path>E:\hijaiyah_od\dataset\latih\Ro047.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>416</width>
+		<height>416</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>Ro</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>233</xmin>
+			<ymin>167</ymin>
+			<xmax>333</xmax>
+			<ymax>343</ymax>
+		</bndbox>
+	</object>
+</annotation>

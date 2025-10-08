@@ -1,0 +1,26 @@
+<annotation>
+	<folder>Zai</folder>
+	<filename>Zai043.jpg</filename>
+	<path>E:\hijaiyah_od\dataset\latih\Zai043.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>416</width>
+		<height>416</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>Zai</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>31</xmin>
+			<ymin>125</ymin>
+			<xmax>146</xmax>
+			<ymax>347</ymax>
+		</bndbox>
+	</object>
+</annotation>

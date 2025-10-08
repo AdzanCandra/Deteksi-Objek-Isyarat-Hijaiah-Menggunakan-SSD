@@ -1,0 +1,26 @@
+<annotation>
+	<folder>Qof</folder>
+	<filename>Qof035.jpg</filename>
+	<path>E:\hijaiyah_od\dataset\latih\Qof035.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>416</width>
+		<height>416</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>Qof</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>173</xmin>
+			<ymin>73</ymin>
+			<xmax>375</xmax>
+			<ymax>314</ymax>
+		</bndbox>
+	</object>
+</annotation>
